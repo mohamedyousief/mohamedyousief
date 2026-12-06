@@ -4,6 +4,10 @@
 
 I mainly work on the backend, building PHP and Laravel systems for SaaS, e-commerce, and chatbot platforms. I also work with React on the front end.
 
+<p>
+  <a href="https://www.linkedin.com/in/mohamed-youssef-0b2b0836a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
 ## Tech stack
 
 <p>
